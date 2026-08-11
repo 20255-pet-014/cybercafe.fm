@@ -13,6 +13,8 @@ slow downloads, and the songs that made the wait worthwhile.
 ![React](https://img.shields.io/badge/React-TypeScript-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
 ![Vite](https://img.shields.io/badge/Vite-Production-646cff?style=for-the-badge&logo=vite&logoColor=white)
 
+[![Cybercafe.fm live player](public/cybercafe-poster.png)](https://cybercafe-fm.vercel.app/)
+
 </div>
 
 ---
