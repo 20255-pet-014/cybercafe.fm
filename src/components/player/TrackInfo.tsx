@@ -1,0 +1,5 @@
+import { AnimatePresence, motion } from 'framer-motion'
+
+export function TrackInfo({ id, title, artist, provider }: { id?: string; title?: string; artist?: string; provider?: 'YouTube' }) {
+  return <div className="text-center"><div className="mb-1 flex items-center justify-center gap-2"><p className="devanagari text-[8px] uppercase tracking-[.2em] text-[#f5e8c8]/35">आता वाजत आहे</p>{provider && <span className="rounded-full border border-white/10 px-1.5 py-0.5 font-mono text-[7px] uppercase tracking-[.12em] text-[#f5e8c8]/30">{provider}</span>}</div><AnimatePresence mode="wait" initial={false}><motion.div key={id} initial={{ opacity: 0, y: 3 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -3 }} transition={{ duration: .18 }}><h2 className="line-clamp-2 text-xl font-semibold tracking-[-.035em] text-[#fff9ec] sm:text-[26px]">{title || 'Cybercafe.fm'}</h2><p className="mt-1 truncate text-xs text-[#f5e8c8]/55 sm:text-sm">{artist || 'Unknown Artist'}</p></motion.div></AnimatePresence></div>
+}
